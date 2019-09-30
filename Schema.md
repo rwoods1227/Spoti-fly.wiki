@@ -28,6 +28,16 @@
 * index on author_id
 * need a property of songlist = [] within object  
 
+## `Songs`
+| Column Name        | Data Type           | details  |
+| :------------- |:-------------:| :-----|
+| id     | integer | not null, primary key |
+| title     | string    |  not null |
+| artist| string    |  not null |
+| created_at| datetime     |  not null|
+| updated_at| datetime     |  not null|
+
+
 ## `Follows`
 | Column Name        | Data Type           | details  |
 | :------------- |:-------------:| :-----|
