@@ -1,15 +1,13 @@
-No idea how to format this with indents and no bullet points in markdown
-
-
+```js
 {  
-&nbsp;&nbsp;&nbsp;entities: {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; playlists: {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1: {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  id: 1,  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;title: "Running from Bluebirds",  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;songList: [2, 4, 7],  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;authorId: 11,  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},  
+  entities: {  
+    playlists: {  
+      1: {  
+        id: 1,  
+        title: "Running from Bluebirds",  
+        songList: [2, 4, 7],  
+        authorId: 11,  
+      },  
       2: {  
         id: 2,  
         title: "The Buzz",  
@@ -27,7 +25,7 @@ No idea how to format this with indents and no bullet points in markdown
       1: {  
         id: 1,  
         title: "bluebirds like blueberries", 
-       artist:"The LadyBugs",  
+        artist:"The LadyBugs",  
       },  
       2: {  
         id: 2,  
@@ -76,3 +74,4 @@ No idea how to format this with indents and no bullet points in markdown
   },  
   session: { currentUserId: 4 }  
 }
+```
