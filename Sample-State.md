@@ -17,6 +17,23 @@
         authorId: 11,  
       }  
     },  
+   songs: {  
+      1: {  
+        id: 1,  
+        title: "bluebirds like blueberries", 
+        authorId: 11,  
+      },  
+      2: {  
+        id: 2,  
+        title: "bluebirds also like blue potatoes",  
+        authorId: 25,  
+      },  
+      3: {  
+        id: 3,  
+        title: "bluebirds are more like fruit",  
+        authorId: 11,  
+      }  
+    },
     users: {  
       11: {  
         id: 11,  
