@@ -3,17 +3,20 @@
     playlists: {  
       1: {  
         id: 1,  
-        title: "bluebirds like blueberries", 
+        title: "Running from Bluebirds", 
+        songList: [2, 4, 7],
         authorId: 11,  
       },  
       2: {  
         id: 2,  
-        title: "bluebirds also like blue potatoes",  
+        title: "The Buzz",  
+        songList:: [10, 17],
         authorId: 25,  
       },  
       3: {  
         id: 3,  
-        title: "bluebirds are more like fruit",  
+        title: "XO-skeleton's greatest hits",  
+        songList: [27, 41],
         authorId: 11,  
       }  
     },  
@@ -21,28 +24,28 @@
       1: {  
         id: 1,  
         title: "bluebirds like blueberries", 
-        authorId: 11,  
+       artist:"The LadyBugs",  
       },  
       2: {  
         id: 2,  
         title: "bluebirds also like blue potatoes",  
-        authorId: 25,  
+        artist: "Praying-Mantis",  
       },  
       3: {  
         id: 3,  
         title: "bluebirds are more like fruit",  
-        authorId: 11,  
+        artist: "Bug-Boys",  
       }  
     },
     users: {  
       11: {  
         id: 11,  
-        username: "blue_macaw",  
+        username: "DragonAmongstFlies",  
         authoredPlaylistIds: [1, 3],         
       },
       25: {  
         id: 25,  
-        username: "blue_toucan",  
+        username: "Sincada",  
         authoredPlaylistIds: [2],  
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"  
       }
@@ -67,7 +70,7 @@
   }, 
   errors: {  
     login: ["Incorrect username/password combination"],  
-    chirpForm: ["Playlist title cannot be blank],  
+    playlistForm: ["Playlist title cannot be blank],  
   },  
   session: { currentUserId: 4 }  
 }
