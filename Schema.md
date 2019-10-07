@@ -54,11 +54,11 @@
 | Column Name        | Data Type           | details  |
 | :------------- |:-------------:| :-----|
 | id     | integer | not null, primary key |
-| playlist_id| integer     |  not null, indexed, foreign_key |
+| followable_id | integer     |  not null, indexed, foreign_key| 
+| followable_type | string     |  not null, indexed, foreign_key |
 | user_id| integer     |  not null, indexed, foreign_key |
 | created_at| datetime     |  not null|
 | updated_at| datetime     |  not null|
 
-* user_id references users
-* playlist_id references playlist
-* index on [:chirp_id, :user_id], uni
+* user_id references current user
+* index on [:followable_id, :user_id, :followable_type], unique: true
