@@ -28,4 +28,4 @@ The following routes, defined in App, will render components between NavBar and 
 * `/chirps/:chirpId`
    * `ChirpShow`   
 * `/chirps/:chirpId/edit`
-`ChirpForm`
+   * `ChirpForm`
