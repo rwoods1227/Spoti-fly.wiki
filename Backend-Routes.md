@@ -4,7 +4,7 @@
 * `GET / StaticPagesController#root`    
 ## API Endpoints
 ### `users`
-* `GET /api/users - returns all users( filtered probably)
+* `GET /api/users' - returns all users( filtered probably)
 * `GET /api/users/:id` - returns user
 * `POST /api/users` - sign up   
 ### `session`   
