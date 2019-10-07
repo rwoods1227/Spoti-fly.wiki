@@ -20,14 +20,15 @@
 | :------------- |:-------------:| :-----|
 | id     | integer | not null, primary key |
 | title     | string    |  not null |
+| songlist     | array    |  not null |
+| private     | boolean    |  default: true |
+| description     | textarea    |   |
 | author_id| integer     |  not null, indexed, foreign_key |
 | created_at| datetime     |  not null|
 | updated_at| datetime     |  not null|
 
 * author_id references users
 * index on author_id
-* need a property of songlist = [] within object  
-
 ## `Songs`
 | Column Name        | Data Type           | details  |
 | :------------- |:-------------:| :-----|
@@ -37,6 +38,16 @@
 | created_at| datetime     |  not null|
 | updated_at| datetime     |  not null|
 
+## `PlaylistSongs`
+| Column Name        | Data Type           | details  |
+| :------------- |:-------------:| :-----|
+| id     | integer | not null, primary key |
+| song_id     | integer | not null, foreign key |
+| playlist_id     | integer | not null, foreign key |
+| created_at| datetime     |  not null|
+| updated_at| datetime     |  not null|
+
+* index on author_id
 
 ## `Follows`
 | Column Name        | Data Type           | details  |
