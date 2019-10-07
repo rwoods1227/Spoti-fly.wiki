@@ -42,31 +42,22 @@
       11: {  
         id: 11,  
         username: "DragonAmongstFlies",  
-        authoredPlaylistIds: [1, 3],         
+        authoredPlaylistIds: [1, 3], 
+        followedUserIds: [1,25],
+        followedPlaylistIds: [2]       
       },  
       25: {  
         id: 25,  
         username: "Sincada",  
-        authoredPlaylistIds: [2],  
+        authoredPlaylistIds: [2], 
+        followedUserIds: [1,25],
+        followedPlaylistIds: [7,19] 
       }  
-    },  
-    follows: {   
-      10: {  
-        followerId: 11,  
-        playlistId: 1,  
-      },  
-      11: {  
-        followerId: 25,  
-       playlistId: 1,  
-      },  
-      12: {    
-        followerId: 25,  
-        playlistId: 3,  
-      },  
     }  
   },  
   ui: {  
-    loading: true/false  
+    loading: true/false,
+    activeSong: Current_Song
   }, 
   errors: {  
     login: ["Incorrect username/password combination"],  
