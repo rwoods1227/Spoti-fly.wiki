@@ -47,7 +47,8 @@
 | created_at| datetime     |  not null|
 | updated_at| datetime     |  not null|
 
-* index on author_id
+* index on song_id
+* index on playlist_id
 
 ## `Follows`
 | Column Name        | Data Type           | details  |
