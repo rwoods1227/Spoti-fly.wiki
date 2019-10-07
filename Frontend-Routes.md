@@ -3,29 +3,33 @@ Our components are organized as follows:
 
 * 'Root'
    * `App`
-     * `NavBar`
+     * `NavBar`(maybe friend activity on other nav as a bonus)
      * (main component goes here)
-     * `Footer`    
+     * `Footer`(music player always rendered)    
 
 
 The following routes, defined in App, will render components between NavBar and Footer.   
 
 * `/`
-   * `Splash`   
+   * `Home/Entry`   
 * `/login`
   *   `SessionForm`   
 * `/signup`
    * `SessionForm`   
-* `/feed`
-    * `ChirpIndex`
-    * `ChirpIndexItem`   
+* `/feed` (fine for now, maybe choose more descriptive name later)
+    * `PlaylistIndex`
+    * `PlaylistIndexItem`   
 * `/users/:userId`
    * `ProfileComponent`
-   * `ChirpIndex`
-      * `ChirpIndexItem`   
-* `/chirps/new`
-   * `ChirpForm`   
-* `/chirps/:chirpId`
-   * `ChirpShow`   
-* `/chirps/:chirpId/edit`
-   * `ChirpForm`
+   * `PlaylistIndex`
+      * `PlaylistIndexItem`   
+* `/playlists/new`
+   * `PlaylistForm`   
+* `/playlists/:playlistId`
+   * `PlaylistShow`   
+* `/playlists/:playlistId/edit`
+   * `PlaylistForm`
+* `/songs`(filtered)
+   * `SongsIndex`
+* `/songs/:songId`
+   * `SongShow`
