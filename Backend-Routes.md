@@ -21,6 +21,6 @@
 * `DELETE /api/playlists/:id` - remove a playlist   
 ### `follows`
 * `POST /api/:followable_type/:followable_id/follows` - follow a followable type
-* `DELETE /api/:followable_type/:followable_id/follows` - unlike a chirp   
+* `DELETE /api/:followable_type/:followable_id/follows` - unfollow a followable type  
 
-Note: follows can only be created and destroyed and are polymorphic and nested 
+Note: follows can only be created and destroyed and are polymorphic and nested. Followable type can be either a playlist or user
