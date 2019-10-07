@@ -16,7 +16,9 @@ Spoti-fly, a Spotify clone, is a music sharing application which allows users to
 * Users can search for other users  
 * Users can search for playlists  
 ### 5. Continuous play while navigating site
-* ??? unsure  
+*  Music playback controls are always present on the site
+*  Navigation to other parts of the site do not interrupt music
+*  Music can be changed by interacting with the playback component as well as selecting music from other playlists  
 ### 6. Following playlists/Friending users
 * Logged in Users can follow playlists  
 * Logged in Users can friend other users  
