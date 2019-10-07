@@ -4,7 +4,8 @@
 * `GET / StaticPagesController#root`    
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed playlists and for the User Search feature
+* `GET /api/users - returns all users( filtered probably)
+* `GET /api/users/:id` - returns user
 * `POST /api/users` - sign up   
 ### `session`   
 * `POST /api/session` - log in
@@ -13,7 +14,7 @@
 * `GET /api/songs` - returns relevant songs (filtered by data/params)
 * `GET /api/songs/:id` - returns song  
 ### `playlists`   
-* `GET /api/playlists` - returns relevant playlists (filtered by data/params) (maybe will decide about the filter )
+* `GET /api/playlists` - returns relevant playlists (filtered by data/params) 
 * `GET /api/playlists/:id` - returns playlist
 * `POST /api/playlists` - creates a playlist
 * `PATCH /api/playlists/:id` - edit a playlist
