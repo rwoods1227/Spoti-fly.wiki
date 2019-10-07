@@ -13,19 +13,19 @@ The following routes, defined in App, will render components between NavBar and 
 * `/`
    * `Splash`   
 * `/login`
-`SessionForm`   
+  *   `SessionForm`   
 * `/signup`
 `SessionForm`   
 * `/feed`
-`ChirpIndex`
-`ChirpIndexItem`   
+    * `ChirpIndex`
+    * `ChirpIndexItem`   
 * `/users/:userId`
-`ProfileComponent`
-`ChirpIndex`
-`ChirpIndexItem`   
+   * `ProfileComponent`
+   * `ChirpIndex`
+      * `ChirpIndexItem`   
 * `/chirps/new`
-`ChirpForm`   
+   * `ChirpForm`   
 * `/chirps/:chirpId`
-`ChirpShow`   
+   * `ChirpShow`   
 * `/chirps/:chirpId/edit`
 `ChirpForm`
