@@ -1,4 +1,4 @@
-```js
+
 # Backend Routes
 ## HTML
 * GET / StaticPagesController#root
@@ -19,4 +19,3 @@ likes
 POST /api/chirps/:chirp_id/likes - like a chirp
 DELETE /api/chirps/:chirp_id/likes - unlike a chirp
 Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
-```
