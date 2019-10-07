@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/login`
   *   `SessionForm`   
 * `/signup`
-`SessionForm`   
+   * `SessionForm`   
 * `/feed`
     * `ChirpIndex`
     * `ChirpIndexItem`   
