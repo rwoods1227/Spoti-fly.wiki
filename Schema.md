@@ -20,7 +20,7 @@
 | :------------- |:-------------:| :-----|
 | id     | integer | not null, primary key |
 | title     | string    |  not null |
-| songlist     | array    |  not null |
+| songlist     | text    |  array: true, default: []|
 | private     | boolean    |  default: true |
 | description     | textarea    |   |
 | author_id| integer     |  not null, indexed, foreign_key |
