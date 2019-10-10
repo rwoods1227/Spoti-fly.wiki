@@ -22,7 +22,7 @@
 | title     | string    |  not null |
 | songlist     | text    |  array: true, default: []|
 | private     | boolean    |  default: true |
-| description     | textarea    |   |
+| description     | string    |   |
 | author_id| integer     |  not null, indexed, foreign_key |
 | created_at| datetime     |  not null|
 | updated_at| datetime     |  not null|
