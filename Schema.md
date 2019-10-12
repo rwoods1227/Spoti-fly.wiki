@@ -20,7 +20,6 @@
 | :------------- |:-------------:| :-----|
 | id     | integer | not null, primary key |
 | title     | string    |  not null |
-| songlist     | text    |  array: true, default: []|
 | private     | boolean    |  default: true |
 | description     | string    |   |
 | author_id| integer     |  not null, indexed, foreign_key |
@@ -28,6 +27,7 @@
 | updated_at| datetime     |  not null|
 
 * author_id references users
+* removed the songlist property it will only be part of the .songs association to songs through the join table 
 * index on author_id
 ## `Songs`
 | Column Name        | Data Type           | details  |
